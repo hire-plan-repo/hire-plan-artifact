@@ -1,0 +1,188 @@
+{
+  "platform_name": "jetson_orin_nx_8gb",
+  "hardware_id": "nvidia_devboard",
+  "version": "jetson_registry_risky_18workloads_transformer_20260512",
+  "notes": "Risky action-space extended registry. Adds DeiT-Tiny and MobileViT-Small classification workloads and SegFormer-B0 segmentation workloads on top of the 12-workload Jetson risky suite, while keeping task-specific datasets aligned with each model's label space.",
+  "workloads": [
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet50_cls_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_resnet50_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_resnet50_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "resnet50-v1-7",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet50_cls_offline_bs8_risky.json",
+      "output_dir": "outputs/jetson_risky_resnet50_two_workloads_20260512/offline",
+      "workload_id": "jetson_resnet50_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "resnet50-v1-7",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilenetv2_cls_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_mobilenetv2_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_mobilenetv2_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "mobilenetv2-12",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilenetv2_cls_offline_bs8_risky.json",
+      "output_dir": "outputs/jetson_risky_mobilenetv2_two_workloads_20260512/offline",
+      "workload_id": "jetson_mobilenetv2_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "mobilenetv2-12",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet101_cls_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_resnet101_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_resnet101_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "resnet101-v1-7",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet101_cls_offline_bs8_risky.json",
+      "output_dir": "outputs/jetson_risky_resnet101_two_workloads_20260512/offline",
+      "workload_id": "jetson_resnet101_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "resnet101-v1-7",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_deit_tiny_cls_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_deit_tiny_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_deit_tiny_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_deit_tiny_cls_offline_bs8_risky.json",
+      "output_dir": "outputs/jetson_risky_deit_tiny_two_workloads_20260512/offline",
+      "workload_id": "jetson_deit_tiny_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilevit_small_cls_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_mobilevit_small_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_mobilevit_small_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "mobilevit-small",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilevit_small_cls_offline_bs8_risky.json",
+      "output_dir": "outputs/jetson_risky_mobilevit_small_two_workloads_20260512/offline",
+      "workload_id": "jetson_mobilevit_small_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "mobilevit-small",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_segformer_b0_seg_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_segformer_b0_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_segformer_b0_seg_single_bs1",
+      "task_type": "segmentation",
+      "scenario": "single_stream",
+      "model_name": "segformer-b0-finetuned-ade-512-512",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_segformer_b0_seg_offline_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_segformer_b0_two_workloads_20260512/offline",
+      "workload_id": "jetson_segformer_b0_seg_offline_bs1",
+      "task_type": "segmentation",
+      "scenario": "offline",
+      "model_name": "segformer-b0-finetuned-ade-512-512",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_lraspp_mobilenet_seg_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_lraspp_mobilenet_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_lraspp_mobilenet_seg_single_bs1",
+      "task_type": "segmentation",
+      "scenario": "single_stream",
+      "model_name": "lraspp_mobilenet",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_lraspp_mobilenet_seg_offline_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_lraspp_mobilenet_two_workloads_20260512/offline",
+      "workload_id": "jetson_lraspp_mobilenet_seg_offline_bs1",
+      "task_type": "segmentation",
+      "scenario": "offline",
+      "model_name": "lraspp_mobilenet",
+      "batch_size": 1,
+      "status": "renamed_from_bs8_filename"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_fcn_resnet101_seg_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_fcn_resnet101_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_fcn_resnet101_seg_single_bs1",
+      "task_type": "segmentation",
+      "scenario": "single_stream",
+      "model_name": "fcn-resnet101-11",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_fcn_resnet101_seg_offline_bs4_risky.json",
+      "output_dir": "outputs/jetson_risky_fcn_resnet101_two_workloads_20260512/offline",
+      "workload_id": "jetson_fcn_resnet101_seg_offline_bs4",
+      "task_type": "segmentation",
+      "scenario": "offline",
+      "model_name": "fcn-resnet101-11",
+      "batch_size": 4,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolov3_det_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_yolov3_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_yolov3_det_single_bs1",
+      "task_type": "detection",
+      "scenario": "single_stream",
+      "model_name": "yolov3-12",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolov3_det_offline_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_yolov3_two_workloads_20260512/offline",
+      "workload_id": "jetson_yolov3_det_offline_bs1",
+      "task_type": "detection",
+      "scenario": "offline",
+      "model_name": "yolov3-12",
+      "batch_size": 1,
+      "status": "renamed_from_bs4_filename"
+    }
+  ]
+}

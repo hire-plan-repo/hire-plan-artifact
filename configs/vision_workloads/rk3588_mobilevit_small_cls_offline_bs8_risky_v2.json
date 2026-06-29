@@ -1,0 +1,63 @@
+{
+  "workload_id": "rk3588_mobilevit_small_cls_offline_bs8",
+  "platform_name": "rk3588_firefly",
+  "hardware_id": "rockchip_devboard",
+  "task_type": "classification",
+  "scenario": "offline",
+  "model_name": "mobilevit-small",
+  "model_path": "/path/to/benchmark_assets/models/mobilevit-small.rknn",
+  "dataset_dir": "/path/to/benchmark_assets/datasets/imagenette10-mini/val",
+  "calibration_image_dir": "/path/to/benchmark_assets/datasets/imagenette10-mini/val",
+  "labels_path": "/path/to/benchmark_assets/datasets/imagenette10-mini/labels.txt",
+  "reference_accuracy": 0.0,
+  "accuracy_metric": "top1",
+  "accuracy_budget_pct": 1.0,
+  "parameter_scale": "5.6M",
+  "batch_size": 8,
+  "input_shape": [
+    8,
+    3,
+    256,
+    256
+  ],
+  "input_layout": "NCHW",
+  "input_name": "pixel_values",
+  "output_name": "logits",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "primary_metric": "offline_fps",
+  "secondary_metrics": [
+    "offline_p99_ms",
+    "memory_mb",
+    "cpu_util_pct",
+    "accelerator_util_pct",
+    "power_w",
+    "offline_fps_per_w",
+    "temperature_c"
+  ],
+  "warmup_runs": 5,
+  "measure_runs": 10,
+  "repeat_runs": 5,
+  "allowed_actions": [
+    "mixed_precision",
+    "operator_fusion",
+    "memory_reuse",
+    "workspace_expansion",
+    "small_channel_opt",
+    "buffer_optimization",
+    "provider_stability_guard",
+    "aggressive_fp16_calib"
+  ],
+  "notes": "RK3588 migrated workload aligned with Jetson definition. Original note: Jetson risky offline classification workload for MobileViT-Small on Imagenette mini.",
+  "runtime_backend": "rknn",
+  "offline_emulated_batch_size": 8,
+  "runtime_batch_size": 1
+}

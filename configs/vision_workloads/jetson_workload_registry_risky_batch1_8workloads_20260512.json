@@ -1,0 +1,88 @@
+{
+  "platform_name": "jetson_orin_nx_8gb",
+  "hardware_id": "nvidia_devboard",
+  "version": "jetson_registry_risky_batch1_8workloads_20260512",
+  "notes": "Risky action-space first batch with 8 workloads: 6 classification + 2 detection. Outputs are isolated from the main-version directories.",
+  "workloads": [
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet50_cls_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_resnet50_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_resnet50_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "resnet50-v1-7",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet50_cls_offline_bs8_risky.json",
+      "output_dir": "outputs/jetson_risky_resnet50_two_workloads_20260512/offline",
+      "workload_id": "jetson_resnet50_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "resnet50-v1-7",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilenetv2_cls_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_mobilenetv2_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_mobilenetv2_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "mobilenetv2-12",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilenetv2_cls_offline_bs8_risky.json",
+      "output_dir": "outputs/jetson_risky_mobilenetv2_two_workloads_20260512/offline",
+      "workload_id": "jetson_mobilenetv2_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "mobilenetv2-12",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet101_cls_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_resnet101_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_resnet101_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "resnet101-v1-7",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet101_cls_offline_bs8_risky.json",
+      "output_dir": "outputs/jetson_risky_resnet101_two_workloads_20260512/offline",
+      "workload_id": "jetson_resnet101_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "resnet101-v1-7",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolov3_det_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_yolov3_two_workloads_20260512/single_stream",
+      "workload_id": "jetson_yolov3_det_single_bs1",
+      "task_type": "detection",
+      "scenario": "single_stream",
+      "model_name": "yolov3-12",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolov3_det_offline_bs1_risky.json",
+      "output_dir": "outputs/jetson_risky_yolov3_two_workloads_20260512/offline",
+      "workload_id": "jetson_yolov3_det_offline_bs1",
+      "task_type": "detection",
+      "scenario": "offline",
+      "model_name": "yolov3-12",
+      "batch_size": 1,
+      "status": "renamed_from_bs4_filename"
+    }
+  ]
+}

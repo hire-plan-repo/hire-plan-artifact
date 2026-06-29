@@ -1,0 +1,3 @@
+{"id":"p001","category":"qa","text":"请解释 Transformer 的自注意力机制。"}
+{"id":"p002","category":"qa","text":"请简述 KV Cache 的作用。"}
+{"id":"p003","category":"qa","text":"请说明量化为什么可能提升推理速度。"}

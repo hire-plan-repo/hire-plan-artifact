@@ -1,0 +1,184 @@
+{
+  "registry_name": "rk3588_task50_fast17_20260604",
+  "source_registry": "rk3588_workload_registry_task50_20260525.json",
+  "selection_basis": "Preserve 13 clean workloads; among remaining 37 choose 17 relatively faster classification/lightweight segmentation/yolov3-anchor workloads for rerun.",
+  "workloads": [
+    {
+      "workload_file": "configs/vision_workloads/rk3588_mobilevit_small_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/rk3588_v2_mobilevit_small_two_workloads/offline",
+      "workload_id": "rk3588_mobilevit_small_cls_offline_bs8",
+      "platform_name": "rk3588_firefly",
+      "model_name": "mobilevit-small",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_lraspp_mobilenet_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/rk3588_v2_lraspp_mobilenet_two_workloads/single_stream",
+      "workload_id": "rk3588_lraspp_mobilenet_seg_single_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_lraspp_mobilenet_seg_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/rk3588_v2_lraspp_mobilenet_two_workloads/offline",
+      "workload_id": "rk3588_lraspp_mobilenet_seg_offline_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_deeplabv3_plus_mobilenet_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/rk3588_v2_deeplabv3_plus_mobilenet_two_workloads/single_stream",
+      "workload_id": "rk3588_deeplabv3_plus_mobilenet_seg_single_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_deeplabv3_plus_mobilenet_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/rk3588_v2_deeplabv3_plus_mobilenet_two_workloads/offline",
+      "workload_id": "rk3588_deeplabv3_plus_mobilenet_seg_offline_bs4",
+      "platform_name": "rk3588_firefly",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_resnet50_v12_cnn_cls_bs1_task50.json",
+      "output_dir": "outputs/rk3588_task50_resnet50_v12_cnn_two_workloads/single_stream",
+      "workload_id": "rk3588_resnet50_v12_cnn_classification_single_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "resnet50-v1-12",
+      "scenario": "single_stream",
+      "task_family": "classification",
+      "task_type": "cnn_classification",
+      "task_subtype": "imagenette_top1"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_resnet50_v12_cnn_cls_offline_bs8_task50.json",
+      "output_dir": "outputs/rk3588_task50_resnet50_v12_cnn_two_workloads/offline",
+      "workload_id": "rk3588_resnet50_v12_cnn_classification_offline_bs8",
+      "platform_name": "rk3588_firefly",
+      "model_name": "resnet50-v1-12",
+      "scenario": "offline",
+      "task_family": "classification",
+      "task_type": "cnn_classification",
+      "task_subtype": "imagenette_top1"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_deit_tiny_vit_cls_bs1_task50.json",
+      "output_dir": "outputs/rk3588_task50_deit_tiny_vit_two_workloads/single_stream",
+      "workload_id": "rk3588_deit_tiny_vit_classification_single_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "scenario": "single_stream",
+      "task_family": "classification",
+      "task_type": "vision_transformer_classification",
+      "task_subtype": "imagenette_top1"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_deit_tiny_vit_cls_offline_bs16_task50.json",
+      "output_dir": "outputs/rk3588_task50_deit_tiny_vit_two_workloads/offline",
+      "workload_id": "rk3588_deit_tiny_vit_classification_offline_bs16",
+      "platform_name": "rk3588_firefly",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "scenario": "offline",
+      "task_family": "classification",
+      "task_type": "vision_transformer_classification",
+      "task_subtype": "imagenette_top1"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_mobilevit_small_hybrid_cls_bs1_task50.json",
+      "output_dir": "outputs/rk3588_task50_mobilevit_hybrid_two_workloads/single_stream",
+      "workload_id": "rk3588_mobilevit_small_hybrid_vit_classification_single_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "mobilevit-small",
+      "scenario": "single_stream",
+      "task_family": "classification",
+      "task_type": "hybrid_vit_classification",
+      "task_subtype": "imagenette_top1"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_mobilevit_small_hybrid_cls_offline_bs16_task50.json",
+      "output_dir": "outputs/rk3588_task50_mobilevit_hybrid_two_workloads/offline",
+      "workload_id": "rk3588_mobilevit_small_hybrid_vit_classification_offline_bs16",
+      "platform_name": "rk3588_firefly",
+      "model_name": "mobilevit-small",
+      "scenario": "offline",
+      "task_family": "classification",
+      "task_type": "hybrid_vit_classification",
+      "task_subtype": "imagenette_top1"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_yolov3_anchor_det_bs1_task50.json",
+      "output_dir": "outputs/rk3588_task50_yolov3_anchor_two_workloads/single_stream",
+      "workload_id": "rk3588_yolov3_anchor_detection_single_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "yolov3-12",
+      "scenario": "single_stream",
+      "task_family": "detection",
+      "task_type": "anchor_based_detection",
+      "task_subtype": "coco_map50"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_yolov3_anchor_det_offline_bs4_task50.json",
+      "output_dir": "outputs/rk3588_task50_yolov3_anchor_two_workloads/offline",
+      "workload_id": "rk3588_yolov3_anchor_detection_offline_bs4",
+      "platform_name": "rk3588_firefly",
+      "model_name": "yolov3-12",
+      "scenario": "offline",
+      "task_family": "detection",
+      "task_type": "anchor_based_detection",
+      "task_subtype": "coco_map50"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_lraspp_mobilenet_lightweight_seg_bs1_task50.json",
+      "output_dir": "outputs/rk3588_task50_lraspp_lightweight_two_workloads/single_stream",
+      "workload_id": "rk3588_lraspp_mobilenet_lightweight_segmentation_single_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "single_stream",
+      "task_family": "segmentation",
+      "task_type": "lightweight_segmentation",
+      "task_subtype": "voc_miou"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_lraspp_mobilenet_lightweight_seg_offline_bs2_task50.json",
+      "output_dir": "outputs/rk3588_task50_lraspp_lightweight_two_workloads/offline",
+      "workload_id": "rk3588_lraspp_mobilenet_lightweight_segmentation_offline_bs2",
+      "platform_name": "rk3588_firefly",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "offline",
+      "task_family": "segmentation",
+      "task_type": "lightweight_segmentation",
+      "task_subtype": "voc_miou"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_deeplabv3_plus_mobilenet_lightweight_seg_bs1_task50.json",
+      "output_dir": "outputs/rk3588_task50_deeplabv3_plus_lightweight_two_workloads/single_stream",
+      "workload_id": "rk3588_deeplabv3_plus_mobilenet_lightweight_segmentation_single_bs1",
+      "platform_name": "rk3588_firefly",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "single_stream",
+      "task_family": "segmentation",
+      "task_type": "lightweight_segmentation",
+      "task_subtype": "voc_miou"
+    },
+    {
+      "workload_file": "configs/vision_workloads/rk3588_deeplabv3_plus_mobilenet_lightweight_seg_offline_bs2_task50.json",
+      "output_dir": "outputs/rk3588_task50_deeplabv3_plus_lightweight_two_workloads/offline",
+      "workload_id": "rk3588_deeplabv3_plus_mobilenet_lightweight_segmentation_offline_bs2",
+      "platform_name": "rk3588_firefly",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "offline",
+      "task_family": "segmentation",
+      "task_type": "lightweight_segmentation",
+      "task_subtype": "voc_miou"
+    }
+  ]
+}

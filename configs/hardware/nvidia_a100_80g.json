@@ -1,0 +1,15 @@
+{
+  "hardware_id": "nvidia_a100_80g",
+  "vendor": "nvidia",
+  "device_count": 1,
+  "memory_gb": 80,
+  "execution_mode": "mock",
+  "capabilities": [
+    "low_precision",
+    "weight_only_quant",
+    "fused_attention",
+    "paged_kv_cache",
+    "kv_cache_quant",
+    "static_padding"
+  ]
+}

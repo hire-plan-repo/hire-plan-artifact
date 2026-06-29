@@ -1,0 +1,50 @@
+[
+  {
+    "name": "low_precision",
+    "category": "model_level",
+    "required_capabilities": ["low_precision"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "low"
+  },
+  {
+    "name": "weight_only_quant",
+    "category": "model_level",
+    "required_capabilities": ["weight_only_quant"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "medium"
+  },
+  {
+    "name": "fused_attention",
+    "category": "model_level",
+    "required_capabilities": ["fused_attention"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "low"
+  },
+  {
+    "name": "paged_kv_cache",
+    "category": "model_level",
+    "required_capabilities": ["paged_kv_cache"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "low"
+  },
+  {
+    "name": "kv_cache_quant",
+    "category": "model_level",
+    "required_capabilities": ["kv_cache_quant"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "medium"
+  },
+  {
+    "name": "static_padding",
+    "category": "model_level",
+    "required_capabilities": ["static_padding"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "low"
+  }
+]

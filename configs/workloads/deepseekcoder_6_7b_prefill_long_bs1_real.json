@@ -1,0 +1,15 @@
+{
+  "workload_id": "deepseekcoder_6_7b_prefill_long_bs1_real",
+  "model_name": "deepseek-coder-6.7b-base",
+  "model_path": "/root/swf/results/SafeCode/UltraEdit/deepseek-coder-6.7b-base",
+  "phase_type": "prefill",
+  "batch_size": 1,
+  "prompt_len": 2048,
+  "gen_len": 32,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "do_sample": false,
+  "primary_metric": "decode_tps",
+  "quality_check": "basic_generation_valid",
+  "pad_to_multiple_of": 128
+}

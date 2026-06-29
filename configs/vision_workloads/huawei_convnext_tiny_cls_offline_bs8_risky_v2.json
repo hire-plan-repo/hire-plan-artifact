@@ -1,0 +1,63 @@
+{
+  "workload_id": "huawei_convnext_tiny_cls_offline_bs8",
+  "platform_name": "huawei_ascend_devboard",
+  "hardware_id": "huawei_devboard",
+  "task_type": "classification",
+  "scenario": "offline",
+  "model_name": "convnext_tiny",
+  "model_path": "/home/HwHiAiUser/benchmark_assets/models/convnext_tiny.om",
+  "dataset_dir": "/home/HwHiAiUser/benchmark_assets/datasets/imagenette10-mini/val",
+  "calibration_image_dir": "/home/HwHiAiUser/benchmark_assets/datasets/imagenette10-mini/val",
+  "labels_path": "/home/HwHiAiUser/benchmark_assets/datasets/imagenette10-mini/labels.txt",
+  "reference_accuracy": 0.0,
+  "accuracy_metric": "top1",
+  "accuracy_budget_pct": 1.0,
+  "parameter_scale": "28.6M",
+  "batch_size": 8,
+  "runtime_batch_size": 1,
+  "offline_emulated_batch_size": 8,
+  "input_shape": [
+    8,
+    3,
+    224,
+    224
+  ],
+  "input_layout": "NCHW",
+  "input_name": "image_tensor",
+  "output_name": "class_logits",
+  "mean": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "std": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "primary_metric": "offline_fps",
+  "secondary_metrics": [
+    "offline_p99_ms",
+    "memory_mb",
+    "cpu_util_pct",
+    "accelerator_util_pct",
+    "power_w",
+    "offline_fps_per_w",
+    "temperature_c"
+  ],
+  "warmup_runs": 5,
+  "measure_runs": 10,
+  "repeat_runs": 5,
+  "allowed_actions": [
+    "mixed_precision",
+    "operator_fusion",
+    "memory_reuse",
+    "workspace_expansion",
+    "small_channel_opt",
+    "buffer_optimization",
+    "provider_stability_guard",
+    "aggressive_fp16_calib"
+  ],
+  "notes": "Huawei migrated workload aligned with Jetson definition and RK3588 migration style. Runtime backend=ascend_acl. Original note: Offline throughput workload for Jetson ResNet50 using batch size 8.",
+  "runtime_backend": "ascend_acl"
+}

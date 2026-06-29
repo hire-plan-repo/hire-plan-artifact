@@ -1,0 +1,459 @@
+{
+  "registry_name": "huawei_workload_registry_task50_20260604.json",
+  "description": "50-workload Huawei registry aligned to Jetson task50 with identical method semantics and Huawei runtime/model paths.",
+  "runtime_backend": "ascend_acl",
+  "hardware_id": "huawei_devboard",
+  "platform_name": "huawei_ascend_devboard",
+  "workloads": [
+    {
+      "workload_file": "configs/vision_workloads/huawei_resnet50_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_resnet50_two_workloads/single_stream",
+      "workload_id": "huawei_resnet50_cls_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "resnet50-v1-7",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_resnet50_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_resnet50_two_workloads/offline",
+      "workload_id": "huawei_resnet50_cls_offline_bs8",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "resnet50-v1-7",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_resnet101_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_resnet101_two_workloads/single_stream",
+      "workload_id": "huawei_resnet101_cls_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "resnet101-v1-7",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_resnet101_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_resnet101_two_workloads/offline",
+      "workload_id": "huawei_resnet101_cls_offline_bs8",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "resnet101-v1-7",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_mobilenetv2_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_mobilenetv2_two_workloads/single_stream",
+      "workload_id": "huawei_mobilenetv2_cls_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "mobilenetv2-12",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_mobilenetv2_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_mobilenetv2_two_workloads/offline",
+      "workload_id": "huawei_mobilenetv2_cls_offline_bs8",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "mobilenetv2-12",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deit_tiny_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_deit_tiny_two_workloads/single_stream",
+      "workload_id": "huawei_deit_tiny_cls_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deit_tiny_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_deit_tiny_two_workloads/offline",
+      "workload_id": "huawei_deit_tiny_cls_offline_bs8",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_mobilevit_small_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_mobilevit_small_two_workloads/single_stream",
+      "workload_id": "huawei_mobilevit_small_cls_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "mobilevit-small",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_mobilevit_small_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_mobilevit_small_two_workloads/offline",
+      "workload_id": "huawei_mobilevit_small_cls_offline_bs8",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "mobilevit-small",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_convnext_tiny_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_convnext_tiny_two_workloads/single_stream",
+      "workload_id": "huawei_convnext_tiny_cls_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "convnext_tiny",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_convnext_tiny_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_convnext_tiny_two_workloads/offline",
+      "workload_id": "huawei_convnext_tiny_cls_offline_bs8",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "convnext_tiny",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolov3_det_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_yolov3_two_workloads/single_stream",
+      "workload_id": "huawei_yolov3_det_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolov3-12",
+      "scenario": "single_stream",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolov3_det_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_yolov3_two_workloads/offline",
+      "workload_id": "huawei_yolov3_det_offline_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolov3-12",
+      "scenario": "offline",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_detr_resnet50_det_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_detr_resnet50_two_workloads/single_stream",
+      "workload_id": "huawei_detr_resnet50_det_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "detr-resnet-50",
+      "scenario": "single_stream",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_detr_resnet50_det_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_detr_resnet50_two_workloads/offline",
+      "workload_id": "huawei_detr_resnet50_det_offline_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "detr-resnet-50",
+      "scenario": "offline",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolos_tiny_det_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_yolos_tiny_two_workloads/single_stream",
+      "workload_id": "huawei_yolos_tiny_det_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolos-tiny",
+      "scenario": "single_stream",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolos_tiny_det_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_yolos_tiny_two_workloads/offline",
+      "workload_id": "huawei_yolos_tiny_det_offline_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolos-tiny",
+      "scenario": "offline",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolos_small_300_det_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_yolos_small_300_two_workloads/single_stream",
+      "workload_id": "huawei_yolos_small_300_det_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolos-small-300",
+      "scenario": "single_stream",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolos_small_300_det_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_yolos_small_300_two_workloads/offline",
+      "workload_id": "huawei_yolos_small_300_det_offline_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolos-small-300",
+      "scenario": "offline",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_fcn_resnet101_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_fcn_resnet101_two_workloads/single_stream",
+      "workload_id": "huawei_fcn_resnet101_seg_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "fcn-resnet101-11",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_fcn_resnet101_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_fcn_resnet101_two_workloads/offline",
+      "workload_id": "huawei_fcn_resnet101_seg_offline_bs4",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "fcn-resnet101-11",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_lraspp_mobilenet_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_lraspp_mobilenet_two_workloads/single_stream",
+      "workload_id": "huawei_lraspp_mobilenet_seg_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_lraspp_mobilenet_seg_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_lraspp_mobilenet_two_workloads/offline",
+      "workload_id": "huawei_lraspp_mobilenet_seg_offline_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_fcn_resnet50_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_fcn_resnet50_two_workloads/single_stream",
+      "workload_id": "huawei_fcn_resnet50_seg_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "fcn_resnet50",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_fcn_resnet50_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_fcn_resnet50_two_workloads/offline",
+      "workload_id": "huawei_fcn_resnet50_seg_offline_bs4",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "fcn_resnet50",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deeplabv3_resnet50_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_deeplabv3_resnet50_two_workloads/single_stream",
+      "workload_id": "huawei_deeplabv3_resnet50_seg_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deeplabv3_resnet50",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deeplabv3_resnet50_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_deeplabv3_resnet50_two_workloads/offline",
+      "workload_id": "huawei_deeplabv3_resnet50_seg_offline_bs4",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deeplabv3_resnet50",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deeplabv3_plus_mobilenet_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_deeplabv3_plus_mobilenet_two_workloads/single_stream",
+      "workload_id": "huawei_deeplabv3_plus_mobilenet_seg_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deeplabv3_plus_mobilenet_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_deeplabv3_plus_mobilenet_two_workloads/offline",
+      "workload_id": "huawei_deeplabv3_plus_mobilenet_seg_offline_bs4",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_segformer_b0_scene_parsing_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_segformer_scene_parsing_two_workloads/single_stream",
+      "workload_id": "huawei_segformer_b0_scene_parsing_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "segformer-b0-finetuned-ade-512-512",
+      "scenario": "single_stream",
+      "task_type": "scene_parsing"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_segformer_b0_scene_parsing_offline_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_segformer_scene_parsing_two_workloads/offline",
+      "workload_id": "huawei_segformer_b0_scene_parsing_offline_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "segformer-b0-finetuned-ade-512-512",
+      "scenario": "offline",
+      "task_type": "scene_parsing"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_resnet50_v12_cnn_cls_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_resnet50_v12_cnn_two_workloads/single_stream",
+      "workload_id": "huawei_resnet50_v12_cnn_classification_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "resnet50-v1-12",
+      "scenario": "single_stream",
+      "task_type": "cnn_classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_resnet50_v12_cnn_cls_offline_bs8_task50.json",
+      "output_dir": "outputs/huawei_task50_resnet50_v12_cnn_two_workloads/offline",
+      "workload_id": "huawei_resnet50_v12_cnn_classification_offline_bs8",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "resnet50-v1-12",
+      "scenario": "offline",
+      "task_type": "cnn_classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deit_tiny_vit_cls_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_deit_tiny_vit_two_workloads/single_stream",
+      "workload_id": "huawei_deit_tiny_vit_classification_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "scenario": "single_stream",
+      "task_type": "vision_transformer_classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deit_tiny_vit_cls_offline_bs16_task50.json",
+      "output_dir": "outputs/huawei_task50_deit_tiny_vit_two_workloads/offline",
+      "workload_id": "huawei_deit_tiny_vit_classification_offline_bs16",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "scenario": "offline",
+      "task_type": "vision_transformer_classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_mobilevit_small_hybrid_cls_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_mobilevit_hybrid_two_workloads/single_stream",
+      "workload_id": "huawei_mobilevit_small_hybrid_vit_classification_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "mobilevit-small",
+      "scenario": "single_stream",
+      "task_type": "hybrid_vit_classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_mobilevit_small_hybrid_cls_offline_bs16_task50.json",
+      "output_dir": "outputs/huawei_task50_mobilevit_hybrid_two_workloads/offline",
+      "workload_id": "huawei_mobilevit_small_hybrid_vit_classification_offline_bs16",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "mobilevit-small",
+      "scenario": "offline",
+      "task_type": "hybrid_vit_classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_detr_resnet50_transformer_det_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_detr_transformer_two_workloads/single_stream",
+      "workload_id": "huawei_detr_resnet50_transformer_detection_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "detr-resnet-50",
+      "scenario": "single_stream",
+      "task_type": "transformer_detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_detr_resnet50_transformer_det_offline_bs4_task50.json",
+      "output_dir": "outputs/huawei_task50_detr_transformer_two_workloads/offline",
+      "workload_id": "huawei_detr_resnet50_transformer_detection_offline_bs4",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "detr-resnet-50",
+      "scenario": "offline",
+      "task_type": "transformer_detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolos_tiny_transformer_det_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_yolos_tiny_transformer_two_workloads/single_stream",
+      "workload_id": "huawei_yolos_tiny_transformer_detection_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolos-tiny",
+      "scenario": "single_stream",
+      "task_type": "transformer_detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolos_tiny_transformer_det_offline_bs4_task50.json",
+      "output_dir": "outputs/huawei_task50_yolos_tiny_transformer_two_workloads/offline",
+      "workload_id": "huawei_yolos_tiny_transformer_detection_offline_bs4",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolos-tiny",
+      "scenario": "offline",
+      "task_type": "transformer_detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolos_small_transformer_det_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_yolos_small_transformer_two_workloads/single_stream",
+      "workload_id": "huawei_yolos_small_300_transformer_detection_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolos-small-300",
+      "scenario": "single_stream",
+      "task_type": "transformer_detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolos_small_transformer_det_offline_bs4_task50.json",
+      "output_dir": "outputs/huawei_task50_yolos_small_transformer_two_workloads/offline",
+      "workload_id": "huawei_yolos_small_300_transformer_detection_offline_bs4",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolos-small-300",
+      "scenario": "offline",
+      "task_type": "transformer_detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolov3_anchor_det_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_yolov3_anchor_two_workloads/single_stream",
+      "workload_id": "huawei_yolov3_anchor_detection_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolov3-12",
+      "scenario": "single_stream",
+      "task_type": "anchor_based_detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_yolov3_anchor_det_offline_bs4_task50.json",
+      "output_dir": "outputs/huawei_task50_yolov3_anchor_two_workloads/offline",
+      "workload_id": "huawei_yolov3_anchor_detection_offline_bs4",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "yolov3-12",
+      "scenario": "offline",
+      "task_type": "anchor_based_detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_lraspp_mobilenet_lightweight_seg_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_lraspp_lightweight_two_workloads/single_stream",
+      "workload_id": "huawei_lraspp_mobilenet_lightweight_segmentation_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "single_stream",
+      "task_type": "lightweight_segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_lraspp_mobilenet_lightweight_seg_offline_bs2_task50.json",
+      "output_dir": "outputs/huawei_task50_lraspp_lightweight_two_workloads/offline",
+      "workload_id": "huawei_lraspp_mobilenet_lightweight_segmentation_offline_bs2",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "offline",
+      "task_type": "lightweight_segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deeplabv3_plus_mobilenet_lightweight_seg_bs1_task50.json",
+      "output_dir": "outputs/huawei_task50_deeplabv3_plus_lightweight_two_workloads/single_stream",
+      "workload_id": "huawei_deeplabv3_plus_mobilenet_lightweight_segmentation_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "single_stream",
+      "task_type": "lightweight_segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/huawei_deeplabv3_plus_mobilenet_lightweight_seg_offline_bs2_task50.json",
+      "output_dir": "outputs/huawei_task50_deeplabv3_plus_lightweight_two_workloads/offline",
+      "workload_id": "huawei_deeplabv3_plus_mobilenet_lightweight_segmentation_offline_bs2",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "offline",
+      "task_type": "lightweight_segmentation"
+    }
+  ]
+}

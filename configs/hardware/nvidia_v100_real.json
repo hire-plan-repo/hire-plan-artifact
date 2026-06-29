@@ -1,0 +1,16 @@
+{
+  "hardware_id": "nvidia_v100_real",
+  "vendor": "nvidia",
+  "device_count": 1,
+  "memory_gb": 32,
+  "execution_mode": "transformers_real",
+  "device": "cuda:0",
+  "capabilities": [
+    "sdpa_attention",
+    "kv_cache",
+    "static_padding_128",
+    "static_padding_256",
+    "prefill_chunking_512",
+    "inference_mode"
+  ]
+}

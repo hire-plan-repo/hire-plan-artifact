@@ -1,0 +1,44 @@
+[
+  {
+    "action_id": "mixed_precision",
+    "display_name_zh": "混合精度",
+    "display_name_en": "Mixed Precision",
+    "category": "runtime_level",
+    "description_zh": "优先使用 Ascend ACL / OM runtime 的低精度推理路径，例如 FP16 对应的高性能执行配置。",
+    "description_en": "Prefer lower-precision Ascend ACL / OM runtime execution paths such as FP16-oriented high-performance modes.",
+    "preconditions": ["hardware_supports_mixed_precision"],
+    "conflicts": [],
+    "repeatable": false,
+    "quality_risk": "low",
+    "forbidden_scenarios": [],
+    "notes": "Smoke-only subset; full experiments use huawei_action_catalog_risky.json."
+  },
+  {
+    "action_id": "operator_fusion",
+    "display_name_zh": "算子融合",
+    "display_name_en": "Operator Fusion",
+    "category": "graph_level",
+    "description_zh": "启用更激进的图优化与融合策略。",
+    "description_en": "Enable more aggressive graph optimization and fusion strategies.",
+    "preconditions": ["runtime_supports_graph_optimization"],
+    "conflicts": [],
+    "repeatable": false,
+    "quality_risk": "low",
+    "forbidden_scenarios": [],
+    "notes": "Smoke-only subset; full experiments use huawei_action_catalog_risky.json."
+  },
+  {
+    "action_id": "provider_stability_guard",
+    "display_name_zh": "稳定性保护",
+    "display_name_en": "Provider Stability Guard",
+    "category": "runtime_level",
+    "description_zh": "回退到更保守稳定的执行路径，规避激进优化带来的失败。",
+    "description_en": "Fall back to a more conservative and stable execution path to avoid failures caused by aggressive optimizations.",
+    "preconditions": ["runtime_supports_provider_fallback"],
+    "conflicts": [],
+    "repeatable": false,
+    "quality_risk": "low",
+    "forbidden_scenarios": [],
+    "notes": "Smoke-only subset; full experiments use huawei_action_catalog_risky.json."
+  }
+]

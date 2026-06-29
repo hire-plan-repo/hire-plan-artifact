@@ -1,0 +1,66 @@
+{
+  "protocol_id": "model_level_llm_bench_v1",
+  "goal": "Evaluate whether LLM-guided optimization sequence planning improves model-level inference performance across heterogeneous hardware.",
+  "warmup_runs": 5,
+  "measure_runs": 10,
+  "baseline_repeat": 5,
+  "single_action_repeat": 5,
+  "pair_action_repeat": 3,
+  "sequence_repeat": 5,
+  "aggregate": "median",
+  "dispersion": "iqr",
+  "fixed_seed": true,
+  "reset_runtime_between_runs": true,
+  "restart_process_between_repeats": true,
+  "clear_cache_between_repeats": false,
+  "record_failed_runs": true,
+  "record_invalid_planner_outputs": true,
+  "sequence_budget": 3,
+  "primary_metric_policy": {
+    "single_stream": "single_fps",
+    "offline": "offline_fps"
+  },
+  "secondary_metrics": [
+    "single_p90_ms",
+    "offline_p99_ms",
+    "memory_mb",
+    "cpu_util_pct",
+    "accelerator_util_pct",
+    "power_w",
+    "single_fps_per_w",
+    "offline_fps_per_w",
+    "temperature_c"
+  ],
+  "quality_constraints": {
+    "classification": {
+      "accuracy_metric": "top1",
+      "max_accuracy_drop_pct": 1.0
+    },
+    "segmentation": {
+      "accuracy_metric": "miou",
+      "max_accuracy_drop_pct": 1.5
+    }
+  },
+  "planner_methods": [
+    "no_opt",
+    "random_seq",
+    "best_single",
+    "greedy",
+    "llm_direct",
+    "llm_augmented"
+  ],
+  "optional_methods": [
+    "oracle_search"
+  ],
+  "planner_logging_fields": [
+    "prompt_tokens",
+    "completion_tokens",
+    "llm_latency_ms",
+    "invalid_output_rate"
+  ],
+  "statistics": {
+    "paired_significance_test": "wilcoxon_signed_rank",
+    "effect_size": "cliffs_delta"
+  },
+  "notes": "Use simulator or surrogate results only for pipeline debugging or auxiliary analysis, not as primary headline results."
+}

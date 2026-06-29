@@ -1,0 +1,64 @@
+{
+  "workload_id": "huawei_lraspp_mobilenet_lightweight_segmentation_single_bs1",
+  "platform_name": "huawei_ascend_devboard",
+  "hardware_id": "huawei_devboard",
+  "task_type": "lightweight_segmentation",
+  "scenario": "single_stream",
+  "model_name": "lraspp_mobilenet",
+  "model_path": "/home/HwHiAiUser/benchmark_assets/models/lraspp_mobilenet.om",
+  "dataset_dir": "/home/HwHiAiUser/benchmark_assets/datasets/voc2012-mini/images",
+  "calibration_image_dir": "/home/HwHiAiUser/benchmark_assets/datasets/voc2012-mini/images",
+  "mask_dir": "/home/HwHiAiUser/benchmark_assets/datasets/voc2012-mini/segmentation_masks",
+  "reference_accuracy": 0.0,
+  "accuracy_metric": "miou",
+  "accuracy_budget_pct": 1.5,
+  "parameter_scale": "3.2M",
+  "batch_size": 1,
+  "input_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "input_layout": "NCHW",
+  "input_name": "input",
+  "output_name": "output",
+  "num_classes": 21,
+  "ignore_index": 255,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "primary_metric": "single_fps",
+  "secondary_metrics": [
+    "single_p90_ms",
+    "memory_mb",
+    "cpu_util_pct",
+    "accelerator_util_pct",
+    "power_w",
+    "single_fps_per_w",
+    "temperature_c"
+  ],
+  "warmup_runs": 5,
+  "measure_runs": 10,
+  "repeat_runs": 5,
+  "allowed_actions": [
+    "memory_reuse",
+    "workspace_expansion",
+    "single_stream_tuning",
+    "buffer_optimization",
+    "small_channel_opt",
+    "provider_stability_guard"
+  ],
+  "notes": "Huawei migrated workload aligned with Jetson definition and RK3588 migration style. Runtime backend=ascend_acl. Original note: Task-extended lightweight segmentation workload for LRASPP-MobileNet.",
+  "task_family": "segmentation",
+  "task_subtype": "voc_miou",
+  "runtime_backend": "ascend_acl",
+  "runtime_batch_size": 1
+}

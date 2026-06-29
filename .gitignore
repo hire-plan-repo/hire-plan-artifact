@@ -1,0 +1,42 @@
+.DS_Store
+
+# Python cache
+__pycache__/
+.pycache/
+.pycache_local/
+*.pyc
+*.pyo
+
+# Local env files
+.env
+.env.local
+
+# Large local assets and outputs
+benchmark_assets_local/
+outputs/
+tmp_hire_merge_xlsx/
+artifact_private/
+
+# Local temp files
+tmp/
+tmp_*/
+*.tmp
+*.log
+
+# Ad hoc local scripts / packaging helpers
+tmp_inspect_yolo_ceil.py
+scripts/create_icse_word_paper.py
+scripts/create_icse_word_paper_backup_20260610.py
+scripts/jetson_task50_autopilot.py
+docs/jetson_resource_commands.md
+
+# iCloud placeholders and local archives
+*.icloud
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Editor / IDE
+.vscode/
+.idea/

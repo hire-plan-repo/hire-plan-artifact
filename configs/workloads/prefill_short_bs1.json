@@ -1,0 +1,13 @@
+{
+  "workload_id": "prefill_short_bs1",
+  "model_name": "Qwen2.5-7B-Instruct",
+  "phase_type": "prefill",
+  "batch_size": 1,
+  "prompt_len": 512,
+  "gen_len": 128,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "do_sample": false,
+  "primary_metric": "decode_tps",
+  "quality_check": "basic_generation_valid"
+}

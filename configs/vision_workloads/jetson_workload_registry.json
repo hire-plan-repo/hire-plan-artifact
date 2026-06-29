@@ -1,0 +1,128 @@
+{
+  "platform_name": "jetson_orin_nx_8gb",
+  "hardware_id": "nvidia_devboard",
+  "version": "jetson_registry_v1",
+  "notes": "Canonical Jetson workload registry after workload-id and filename normalization.",
+  "workloads": [
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet50_cls_bs1.json",
+      "output_dir": "outputs/jetson_resnet50_two_workloads/single_stream",
+      "workload_id": "jetson_resnet50_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "resnet50-v1-7",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet50_cls_offline_bs8.json",
+      "output_dir": "outputs/jetson_resnet50_two_workloads/offline",
+      "workload_id": "jetson_resnet50_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "resnet50-v1-7",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilenetv2_cls_bs1.json",
+      "output_dir": "outputs/jetson_mobilenetv2_single_stream",
+      "workload_id": "jetson_mobilenetv2_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "mobilenetv2-12",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilenetv2_cls_offline_bs8.json",
+      "output_dir": "outputs/jetson_mobilenetv2_offline",
+      "workload_id": "jetson_mobilenetv2_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "mobilenetv2-12",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet101_cls_bs1.json",
+      "output_dir": "outputs/resnet101_single_stream_repull",
+      "workload_id": "jetson_resnet101_cls_single_bs1",
+      "task_type": "classification",
+      "scenario": "single_stream",
+      "model_name": "resnet101-v1-7",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet101_cls_offline_bs8.json",
+      "output_dir": "outputs/resnet101_offline_repull",
+      "workload_id": "jetson_resnet101_cls_offline_bs8",
+      "task_type": "classification",
+      "scenario": "offline",
+      "model_name": "resnet101-v1-7",
+      "batch_size": 8,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_lraspp_mobilenet_seg_bs1.json",
+      "output_dir": "outputs/jetson_lraspp_mobilenet_single_stream",
+      "workload_id": "jetson_lraspp_mobilenet_seg_single_bs1",
+      "task_type": "segmentation",
+      "scenario": "single_stream",
+      "model_name": "lraspp_mobilenet",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_lraspp_mobilenet_seg_offline_bs1.json",
+      "output_dir": "outputs/jetson_lraspp_mobilenet_offline",
+      "workload_id": "jetson_lraspp_mobilenet_seg_offline_bs1",
+      "task_type": "segmentation",
+      "scenario": "offline",
+      "model_name": "lraspp_mobilenet",
+      "batch_size": 1,
+      "status": "renamed_from_bs8_filename"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_fcn_resnet101_seg_bs1.json",
+      "output_dir": "outputs/jetson_fcn_resnet101_single_stream",
+      "workload_id": "jetson_fcn_resnet101_seg_single_bs1",
+      "task_type": "segmentation",
+      "scenario": "single_stream",
+      "model_name": "fcn-resnet101-11",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_fcn_resnet101_seg_offline_bs4.json",
+      "output_dir": "outputs/jetson_fcn_resnet101_offline",
+      "workload_id": "jetson_fcn_resnet101_seg_offline_bs4",
+      "task_type": "segmentation",
+      "scenario": "offline",
+      "model_name": "fcn-resnet101-11",
+      "batch_size": 4,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolov3_det_bs1.json",
+      "output_dir": "outputs/jetson_yolov3_coco_single_stream",
+      "workload_id": "jetson_yolov3_det_single_bs1",
+      "task_type": "detection",
+      "scenario": "single_stream",
+      "model_name": "yolov3-12",
+      "batch_size": 1,
+      "status": "ready"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolov3_det_offline_bs1.json",
+      "output_dir": "outputs/jetson_yolov3_coco_offline",
+      "workload_id": "jetson_yolov3_det_offline_bs1",
+      "task_type": "detection",
+      "scenario": "offline",
+      "model_name": "yolov3-12",
+      "batch_size": 1,
+      "status": "renamed_from_bs4_filename"
+    }
+  ]
+}

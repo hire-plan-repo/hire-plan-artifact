@@ -1,0 +1,13 @@
+{
+  "workloads": [
+    {
+      "workload_file": "configs/vision_workloads/huawei_resnet50_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/huawei_task50_main_resnet50_two_workloads/single_stream",
+      "workload_id": "huawei_resnet50_cls_single_bs1",
+      "platform_name": "huawei_ascend_devboard",
+      "model_name": "resnet50-v1-7",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    }
+  ]
+}

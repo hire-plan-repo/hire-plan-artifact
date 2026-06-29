@@ -1,0 +1,64 @@
+{
+  "workload_id": "rk3588_deeplabv3_plus_mobilenet_lightweight_segmentation_single_bs1",
+  "platform_name": "rk3588_firefly",
+  "hardware_id": "rockchip_devboard",
+  "task_type": "lightweight_segmentation",
+  "scenario": "single_stream",
+  "model_name": "deeplabv3_plus_mobilenet",
+  "model_path": "/path/to/benchmark_assets/models/deeplabv3_plus_mobilenet.rknn",
+  "dataset_dir": "/path/to/benchmark_assets/datasets/voc2012-mini/images",
+  "calibration_image_dir": "/path/to/benchmark_assets/datasets/voc2012-mini/images",
+  "mask_dir": "/path/to/benchmark_assets/datasets/voc2012-mini/segmentation_masks",
+  "reference_accuracy": 0.0,
+  "accuracy_metric": "miou",
+  "accuracy_budget_pct": 1.5,
+  "parameter_scale": "11.0M",
+  "batch_size": 1,
+  "runtime_batch_size": 1,
+  "input_shape": [
+    1,
+    3,
+    520,
+    520
+  ],
+  "input_layout": "NCHW",
+  "input_name": "image",
+  "output_name": "mask",
+  "num_classes": 21,
+  "ignore_index": 255,
+  "mean": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "std": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "primary_metric": "single_fps",
+  "secondary_metrics": [
+    "single_p90_ms",
+    "memory_mb",
+    "cpu_util_pct",
+    "accelerator_util_pct",
+    "power_w",
+    "single_fps_per_w",
+    "temperature_c"
+  ],
+  "warmup_runs": 5,
+  "measure_runs": 10,
+  "repeat_runs": 5,
+  "allowed_actions": [
+    "memory_reuse",
+    "workspace_expansion",
+    "single_stream_tuning",
+    "buffer_optimization",
+    "small_channel_opt",
+    "provider_stability_guard"
+  ],
+  "notes": "Task-extended lightweight segmentation workload for DeepLabV3+ MobileNet.",
+  "runtime_backend": "rknn",
+  "task_family": "segmentation",
+  "task_subtype": "voc_miou"
+}

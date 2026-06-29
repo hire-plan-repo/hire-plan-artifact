@@ -1,0 +1,64 @@
+{
+  "workload_id": "huawei_mobilevit_small_cls_offline_bs8",
+  "platform_name": "huawei_ascend_devboard",
+  "hardware_id": "huawei_devboard",
+  "task_type": "classification",
+  "scenario": "offline",
+  "model_name": "mobilevit-small",
+  "model_path": "/home/HwHiAiUser/benchmark_assets/models/mobilevit-small.om",
+  "dataset_dir": "/home/HwHiAiUser/benchmark_assets/datasets/imagenette10-mini/val",
+  "calibration_image_dir": "/home/HwHiAiUser/benchmark_assets/datasets/imagenette10-mini/val",
+  "labels_path": "/home/HwHiAiUser/benchmark_assets/datasets/imagenette10-mini/labels.txt",
+  "reference_accuracy": 0.0,
+  "accuracy_metric": "top1",
+  "accuracy_budget_pct": 1.0,
+  "parameter_scale": "5.6M",
+  "batch_size": 8,
+  "input_shape": [
+    8,
+    3,
+    256,
+    256
+  ],
+  "input_layout": "NCHW",
+  "input_name": "pixel_values",
+  "output_name": "logits",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "primary_metric": "offline_fps",
+  "secondary_metrics": [
+    "offline_p99_ms",
+    "memory_mb",
+    "cpu_util_pct",
+    "accelerator_util_pct",
+    "power_w",
+    "offline_fps_per_w",
+    "temperature_c"
+  ],
+  "warmup_runs": 0,
+  "measure_runs": 1,
+  "repeat_runs": 1,
+  "allowed_actions": [
+    "mixed_precision",
+    "operator_fusion",
+    "memory_reuse",
+    "workspace_expansion",
+    "small_channel_opt",
+    "buffer_optimization",
+    "provider_stability_guard",
+    "aggressive_fp16_calib"
+  ],
+  "notes": "Huawei migrated workload aligned with Jetson definition and RK3588 migration style. Runtime backend=ascend_acl. Original note: Jetson risky offline classification workload for MobileViT-Small on Imagenette mini. Huawei msame_fast run: full method/action semantics retained; sampling counts reduced because board currently uses msame CLI fallback.",
+  "runtime_backend": "ascend_acl",
+  "offline_emulated_batch_size": 8,
+  "runtime_batch_size": 1,
+  "quality_eval_num_images": 1
+}

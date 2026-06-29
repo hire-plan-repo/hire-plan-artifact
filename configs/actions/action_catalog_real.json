@@ -1,0 +1,50 @@
+[
+  {
+    "name": "sdpa_attention",
+    "category": "model_level",
+    "required_capabilities": ["sdpa_attention"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "low"
+  },
+  {
+    "name": "kv_cache",
+    "category": "model_level",
+    "required_capabilities": ["kv_cache"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "low"
+  },
+  {
+    "name": "static_padding_128",
+    "category": "model_level",
+    "required_capabilities": ["static_padding_128"],
+    "preconditions": [],
+    "conflicts": ["static_padding_256"],
+    "quality_risk": "low"
+  },
+  {
+    "name": "static_padding_256",
+    "category": "model_level",
+    "required_capabilities": ["static_padding_256"],
+    "preconditions": [],
+    "conflicts": ["static_padding_128"],
+    "quality_risk": "medium"
+  },
+  {
+    "name": "prefill_chunking_512",
+    "category": "model_level",
+    "required_capabilities": ["prefill_chunking_512"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "low"
+  },
+  {
+    "name": "inference_mode",
+    "category": "model_level",
+    "required_capabilities": ["inference_mode"],
+    "preconditions": [],
+    "conflicts": [],
+    "quality_risk": "low"
+  }
+]

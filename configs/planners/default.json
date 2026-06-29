@@ -1,0 +1,7 @@
+{
+  "budget": 3,
+  "exploration_weight": 0.15,
+  "llm_prior_weight": 0.2,
+  "risk_penalty": 0.1,
+  "early_stop_threshold": 0.005
+}

@@ -1,0 +1,277 @@
+{
+  "registry_name": "jetson_workload_registry_risky_v2_30workloads_main15_20260513.json",
+  "num_models": 15,
+  "num_workloads": 30,
+  "workloads": [
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet50_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_resnet50_two_workloads/single_stream",
+      "workload_id": "jetson_resnet50_cls_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "resnet50-v1-7",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet50_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_resnet50_two_workloads/offline",
+      "workload_id": "jetson_resnet50_cls_offline_bs8",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "resnet50-v1-7",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet101_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_resnet101_two_workloads/single_stream",
+      "workload_id": "jetson_resnet101_cls_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "resnet101-v1-7",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_resnet101_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_resnet101_two_workloads/offline",
+      "workload_id": "jetson_resnet101_cls_offline_bs8",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "resnet101-v1-7",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilenetv2_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_mobilenetv2_two_workloads/single_stream",
+      "workload_id": "jetson_mobilenetv2_cls_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "mobilenetv2-12",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilenetv2_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_mobilenetv2_two_workloads/offline",
+      "workload_id": "jetson_mobilenetv2_cls_offline_bs8",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "mobilenetv2-12",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_deit_tiny_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_deit_tiny_two_workloads/single_stream",
+      "workload_id": "jetson_deit_tiny_cls_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_deit_tiny_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_deit_tiny_two_workloads/offline",
+      "workload_id": "jetson_deit_tiny_cls_offline_bs8",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "deit-tiny-distilled-patch16-224",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilevit_small_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_mobilevit_small_two_workloads/single_stream",
+      "workload_id": "jetson_mobilevit_small_cls_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "mobilevit-small",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_mobilevit_small_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_mobilevit_small_two_workloads/offline",
+      "workload_id": "jetson_mobilevit_small_cls_offline_bs8",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "mobilevit-small",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_convnext_tiny_cls_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_convnext_tiny_two_workloads/single_stream",
+      "workload_id": "jetson_convnext_tiny_cls_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "convnext_tiny",
+      "scenario": "single_stream",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_convnext_tiny_cls_offline_bs8_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_convnext_tiny_two_workloads/offline",
+      "workload_id": "jetson_convnext_tiny_cls_offline_bs8",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "convnext_tiny",
+      "scenario": "offline",
+      "task_type": "classification"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolov3_det_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_yolov3_two_workloads/single_stream",
+      "workload_id": "jetson_yolov3_det_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "yolov3-12",
+      "scenario": "single_stream",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolov3_det_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_yolov3_two_workloads/offline",
+      "workload_id": "jetson_yolov3_det_offline_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "yolov3-12",
+      "scenario": "offline",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_detr_resnet50_det_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_detr_resnet50_two_workloads/single_stream",
+      "workload_id": "jetson_detr_resnet50_det_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "detr-resnet-50",
+      "scenario": "single_stream",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_detr_resnet50_det_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_detr_resnet50_two_workloads/offline",
+      "workload_id": "jetson_detr_resnet50_det_offline_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "detr-resnet-50",
+      "scenario": "offline",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolos_tiny_det_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_yolos_tiny_two_workloads/single_stream",
+      "workload_id": "jetson_yolos_tiny_det_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "yolos-tiny",
+      "scenario": "single_stream",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolos_tiny_det_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_yolos_tiny_two_workloads/offline",
+      "workload_id": "jetson_yolos_tiny_det_offline_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "yolos-tiny",
+      "scenario": "offline",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolos_small_300_det_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_yolos_small_300_two_workloads/single_stream",
+      "workload_id": "jetson_yolos_small_300_det_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "yolos-small-300",
+      "scenario": "single_stream",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_yolos_small_300_det_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_yolos_small_300_two_workloads/offline",
+      "workload_id": "jetson_yolos_small_300_det_offline_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "yolos-small-300",
+      "scenario": "offline",
+      "task_type": "detection"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_fcn_resnet101_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_fcn_resnet101_two_workloads/single_stream",
+      "workload_id": "jetson_fcn_resnet101_seg_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "fcn-resnet101-11",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_fcn_resnet101_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_fcn_resnet101_two_workloads/offline",
+      "workload_id": "jetson_fcn_resnet101_seg_offline_bs4",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "fcn-resnet101-11",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_lraspp_mobilenet_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_lraspp_mobilenet_two_workloads/single_stream",
+      "workload_id": "jetson_lraspp_mobilenet_seg_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_lraspp_mobilenet_seg_offline_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_lraspp_mobilenet_two_workloads/offline",
+      "workload_id": "jetson_lraspp_mobilenet_seg_offline_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "lraspp_mobilenet",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_fcn_resnet50_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_fcn_resnet50_two_workloads/single_stream",
+      "workload_id": "jetson_fcn_resnet50_seg_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "fcn_resnet50",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_fcn_resnet50_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_fcn_resnet50_two_workloads/offline",
+      "workload_id": "jetson_fcn_resnet50_seg_offline_bs4",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "fcn_resnet50",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_deeplabv3_resnet50_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_deeplabv3_resnet50_two_workloads/single_stream",
+      "workload_id": "jetson_deeplabv3_resnet50_seg_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "deeplabv3_resnet50",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_deeplabv3_resnet50_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_deeplabv3_resnet50_two_workloads/offline",
+      "workload_id": "jetson_deeplabv3_resnet50_seg_offline_bs4",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "deeplabv3_resnet50",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_deeplabv3_plus_mobilenet_seg_bs1_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_deeplabv3_plus_mobilenet_two_workloads/single_stream",
+      "workload_id": "jetson_deeplabv3_plus_mobilenet_seg_single_bs1",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "single_stream",
+      "task_type": "segmentation"
+    },
+    {
+      "workload_file": "configs/vision_workloads/jetson_deeplabv3_plus_mobilenet_seg_offline_bs4_risky_v2.json",
+      "output_dir": "outputs/jetson_v2_deeplabv3_plus_mobilenet_two_workloads/offline",
+      "workload_id": "jetson_deeplabv3_plus_mobilenet_seg_offline_bs4",
+      "platform_name": "jetson_orin_nx_8gb",
+      "model_name": "deeplabv3_plus_mobilenet",
+      "scenario": "offline",
+      "task_type": "segmentation"
+    }
+  ]
+}

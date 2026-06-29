@@ -1,0 +1,15 @@
+{
+  "workload_id": "deepseekcoder_6_7b_decode_batch_bs4_real",
+  "model_name": "deepseek-coder-6.7b-base",
+  "model_path": "/root/swf/results/SafeCode/UltraEdit/deepseek-coder-6.7b-base",
+  "phase_type": "decode",
+  "batch_size": 4,
+  "prompt_len": 512,
+  "gen_len": 16,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "do_sample": false,
+  "primary_metric": "decode_tps",
+  "quality_check": "basic_generation_valid",
+  "pad_to_multiple_of": 128
+}
